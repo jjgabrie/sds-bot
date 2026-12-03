@@ -1,0 +1,12 @@
+# Machine-specific settings (paths to the local Box / OneDrive folders)
+sds-bot.config.json
+
+# Generated workbooks and logs
+*.xlsx
+*.log
+SDS_Log.csv
+SDS_RunLog.csv
+
+# OS cruft
+Thumbs.db
+.DS_Store

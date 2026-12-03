@@ -1,0 +1,9 @@
+{
+    "LibraryRoot": "C:\\Users\\<you>\\Box\\<Shared Lab Folder>\\Safety Data Sheets",
+    "ResponsesXlsx": "C:\\Users\\<you>\\OneDrive\\SDS Requests.xlsx",
+    "ExtraInbox": "C:\\Users\\<you>\\OneDrive\\SDS Requests\\inbox",
+    "Email": {
+        "Mode": "outbox",
+        "Outbox": "C:\\Users\\<you>\\OneDrive\\SDS Requests\\outbox"
+    }
+}
